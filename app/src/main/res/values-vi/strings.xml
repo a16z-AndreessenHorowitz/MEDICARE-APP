@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Nhắc Thuốc</string>
+    <string name="text_guest">Khách</string>
+    <string name="no_meds_today">Hôm nay không có lịch uống thuốc</string>
+    <string name="test_notification">Thử thông báo</string>
+    <string name="add_medication">Thêm thuốc</string>
+    <string name="add_tracker">Thêm tên thuốc bằng hình ảnh</string>
+    <string name="add_dose">Thêm liều dùng</string>
+    <string name="title_what_med">Bạn muốn thêm loại thuốc nào?</string>
+    <string name="hint_search_med">Tìm kiếm hoặc nhập tên thuốc</string>
+    <string name="btn_continue">Tiếp tục</string>
+    <string name="title_how_often">Bạn uống thuốc này bao lâu một lần?</string>
+    <string name="freq_daily">Mỗi ngày</string>
+    <string name="freq_every_other_day">Cách ngày</string>
+    <string name="freq_specific_days">Những ngày cụ thể trong tuần</string>
+    <string name="freq_recurring">Theo chu kỳ lặp lại</string>
+    <string name="freq_every_week">Mỗi tuần</string>
+    <string name="freq_every_month">Mỗi tháng</string>
+    <string name="freq_on_demand">Chỉ khi cần</string>
+
+    <string name="title_when_dose">Bạn cần dùng liều vào lúc nào?</string>
+    <string name="label_take_dose">Dùng 1 liều</string>
+    <string name="btn_next">Tiếp theo</string>
+</resources>

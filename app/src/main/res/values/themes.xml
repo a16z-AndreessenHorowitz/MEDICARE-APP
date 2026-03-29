@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Medicine" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.Medicine" parent="Base.Theme.Medicine" />
+
+    <style name="Theme.Medicine.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo_scaled</item>
+
+        <item name="postSplashScreenTheme">@style/Theme.Medicine</item>
+    </style>
+<!--    ảnh logo-->
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>
